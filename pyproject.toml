@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chopgrad"
+version = "0.1.0"
+description = "Pixel-wise losses for latent video diffusion via truncated backpropagation through the VAE decoder cache."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "diffusers>=0.38.0",
+]
+
+[project.urls]
+Homepage = "https://princeton-computational-imaging.github.io/ChopGrad/"
+Paper = "https://arxiv.org/abs/2603.17812"
+
+# Reference training/inference scripts live in this repo under examples/ and are
+# not installed as a package; install the extra below, then run from a checkout.
+[project.optional-dependencies]
+examples = [
+    "gdown",
+    "lpips",
+    "matplotlib",
+    "tensorboard",
+    "torchvision",
+    "wandb",
+    "xfuser",
+    "yunchang",
+]
+
+[tool.hatch.build.targets.wheel]
+# Ship only the importable library; models/, examples/, configs/ stay in the repo.
+packages = ["chopgrad"]

@@ -1,0 +1,71 @@
+# Byte-compiled / optimized / DLLs
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging (Hatch / setuptools)
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+
+# Secrets / local env (never commit)
+.env
+.env.*
+!.env.example
+
+# Weights & Biases
+wandb/
+
+# TensorBoard and other metric logs (see README LOG_DIR)
+runs/
+tb_logs/
+
+# Checkpoints and inference outputs (README: CHECKPOINT_DIR, INFERENCE_OUTPUT_DIR)
+checkpoints/
+*_checkpoints/
+outputs/
+results/
+experiments/
+
+# Prepared example dataset defaults (examples/download_and_prepare_example_dataset.py)
+sdsd_prepared/
+
+# Common local data roots (configs often point TRAIN_DIR / VAL_DIR under the checkout)
+/train/
+/val/
+data/
+datasets/
