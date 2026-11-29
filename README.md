@@ -137,6 +137,8 @@ Common fields (training and inference):
 | `INFERENCE_OUTPUT_DIR` | Where the inference script writes its mp4s. |
 | `INFERENCE_MAX_VIDEOS` | Optional cap on how many videos to process per inference run. |
 
+The sequence-parallel Wan transformer in [`models/wan_sp.py`](models/wan_sp.py) uses [`YunChang`](https://github.com/feifeibear/long-context-attention)'s `LongContextAttention` implementation. For the method behind the `RING_SIZE` and `ULYSSES_SIZE` configuration, see [USP: A Unified Sequence Parallelism Approach for Long Context Generative AI](https://arxiv.org/abs/2405.07719).
+
 LTX-2.3 additionally carries `AUDIO_TEXT_DIM`, `AUDIO_IN_CHANNELS`, `AUDIO_NUM_FRAMES`, `LTX23_CONFIG_OVERRIDES`, and `LTX23_PROMPT_ADALN_RENAMES` for its multimodal transformer.
 
 Every dataset / checkpoint / output path in the shipped configs defaults to `None`. You must either fill them in or pass them on the CLI; the script exits early with a helpful message otherwise.
